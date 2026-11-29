@@ -1,4 +1,4 @@
-# SitePro Brasil
+﻿# SitePro Brasil
 
 > Site institucional profissional para pequenas e médias empresas no Brasil por R$ 444,00 por ano (equivalente a R$ 37,00 por mês), com domínio .com.br, hospedagem, e-mail profissional e suporte inclusos. Site no ar em até 72 horas.
 
@@ -101,3 +101,11 @@ Preencha o formulário de atendimento do site e seguimos com você pelo WhatsApp
 ## Páginas
 
 - [Página da oferta](https://www.siteprobrasil.com.br/): modelos, o que está incluso, preço, etapas e perguntas frequentes.
+
+## Oferta Landing Page R$ 99 (/oferta99)
+
+- URL: https://www.siteprobrasil.com.br/oferta99
+- Serviço: Landing page profissional personalizada, pronta em até 2 horas.
+- Preço: R$ 99,00 no Pix (pagamento único, sem mensalidade e sem fidelidade).
+- Condição: O cliente visualiza a página pronta antes de pagar.
+- Como funciona: Contato via WhatsApp, montagem em até 2 horas e pagamento apenas após aprovação.
